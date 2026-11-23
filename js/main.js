@@ -5,9 +5,6 @@ function initTopBar() {
   if (document.body.classList.contains('book-landing')) return;
   if (document.querySelector('.top-cta-bar')) return;
 
-  const script = document.querySelector('script[src*="main.js"]');
-  const base = script ? script.getAttribute('src').replace(/js\/main\.js.*$/, '') : '';
-
   const bar = document.createElement('div');
   bar.className = 'top-cta-bar';
   bar.setAttribute('role', 'banner');
@@ -17,7 +14,7 @@ function initTopBar() {
       <div class="top-cta-bar__actions">
         <a href="tel:+918709328057" class="top-cta-link">📞 Call Now</a>
         <a href="https://wa.me/918709328057?text=Hi!%20I%20want%20to%20book%20a%20session%20at%20ES%20Podcast%20Studio" class="top-cta-link top-cta-link--wa" target="_blank" rel="noopener">WhatsApp</a>
-        <a href="${base}contact.html" class="top-cta-btn">Book Now</a>
+        <a href="/contact" class="top-cta-btn">Book Now</a>
       </div>
     </div>
   `;
@@ -347,18 +344,17 @@ if (slotEl) {
   slotEl.textContent = `${days[d.getDay()]} ${d.getDate()}/${d.getMonth() + 1} · 11:00 AM`;
 }
 
-// Active nav link
-const currentPath = window.location.pathname.replace(/\/$/, '') || '/index.html';
+// Active nav link (works with /about and legacy /about.html)
+const currentPath = window.location.pathname
+  .replace(/\/index\.html$/, '')
+  .replace(/\.html$/, '')
+  .replace(/\/$/, '') || '/';
 document.querySelectorAll('.nav-links a').forEach((link) => {
   const href = link.getAttribute('href');
-  if (!href || href.startsWith('http') || href.includes('contact')) return;
-  const normalized = href.replace(/\/$/, '') || '/';
-  if (
-    currentPath.endsWith(normalized.replace(/^\//, '')) ||
-    (currentPath.includes('blog') && href.includes('blog'))
-  ) {
-    link.classList.add('active');
-  }
+  if (!href || href.startsWith('http') || href.startsWith('#') || href.includes('contact')) return;
+  const path = href.split(/[?#]/)[0].replace(/\/$/, '') || '/';
+  const isCurrent = path === '/' ? currentPath === '/' : currentPath === path;
+  if (isCurrent) link.classList.add('active');
 });
 
 // AOS init
