@@ -12,8 +12,8 @@ function initTopBar() {
     <div class="container top-cta-bar__inner">
       <span class="top-cta-bar__text">📍 Sector 63, Noida · Premium podcast studio from ₹1999/hr</span>
       <div class="top-cta-bar__actions">
-        <a href="tel:+918709328057" class="top-cta-link">📞 Call Now</a>
-        <a href="https://wa.me/918709328057?text=Hi!%20I%20want%20to%20book%20a%20session%20at%20ES%20Podcast%20Studio" class="top-cta-link top-cta-link--wa" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="tel:+917761045361" class="top-cta-link">📞 Call Now</a>
+        <a href="https://wa.me/917761045361?text=Hi!%20I%20want%20to%20book%20a%20session%20at%20ES%20Podcast%20Studio" class="top-cta-link top-cta-link--wa" target="_blank" rel="noopener">WhatsApp</a>
         <a href="/contact" class="top-cta-btn">Book Now</a>
       </div>
     </div>
@@ -163,7 +163,7 @@ function buildWhatsAppBookingUrl(fd) {
   ]
     .filter(Boolean)
     .join('\n');
-  return `https://wa.me/918709328057?text=${encodeURIComponent(msg)}`;
+  return `https://wa.me/917761045361?text=${encodeURIComponent(msg)}`;
 }
 
 function initBookingModal() {
