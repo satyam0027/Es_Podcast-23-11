@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+       <loc>https://www.espodcaststudio.com/</loc>
+       <lastmod>2026-12-13T17:57:22+00:00</lastmod>
+       <priority>1.0000</priority>
+  </url>
+  <url>
+       <loc>https://www.espodcaststudio.com/about</loc>
+       <lastmod>2026-12-04T23:19:12+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://www.espodcaststudio.com/services</loc>
+       <lastmod>2026-12-04T23:19:13+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://www.espodcaststudio.com/gallery</loc>
+       <lastmod>2026-12-13T17:57:24+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://www.espodcaststudio.com/pricing</loc>
+       <lastmod>2026-12-04T23:19:13+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://www.espodcaststudio.com/contact</loc>
+       <lastmod>2026-12-16T09:14:53+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+</urlset>

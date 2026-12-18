@@ -1,0 +1,4 @@
+User-agent: *
+allow: 
+Disallow: /cgi-bin/
+Sitemap: https://www.espodcaststudio.com/sitemap.xml
